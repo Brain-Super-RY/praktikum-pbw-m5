@@ -55,7 +55,7 @@
 }
 
 [data-bs-theme='dark'] {
-  /* Layer 2: Semantic Tokens (Cyber-Void Dark Mode — Reference Default) */
+  /* Layer 2: Semantic Tokens (Cyber-Void Dark Mode — Default) */
   --tf-bg: var(--tf-void-950);
   --tf-surface: rgba(8, 12, 28, 0.9);
   --tf-surface-subtle: rgba(18, 52, 226, 0.14);

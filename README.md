@@ -12,19 +12,18 @@ Proyek **UNSIKA TechFest 2026** adalah landing page event teknologi kampus (Prog
 ```text
 praktikum-pbw-m5/
 ├── .gitignore
-├── AGENTS.md
 ├── README.md
 ├── index.html
-├── assets/
-│   ├── css/
-│   │   └── custom.css      # 3-layer design tokens (primitive -> semantic -> --bs-*) & dark mode
-│   └── js/
-│       └── main.js         # Dark mode switcher, filter, modal, pagination, live pass & validasi
-└── docs/
-    └── agents/
-        ├── domain.md
-        ├── issue-tracker.md
-        └── triage-labels.md
+└── assets/
+    ├── css/
+    │   └── custom.css      # 3-layer Cyber-HUD design tokens & Bootstrap --bs-* overrides
+    ├── img/
+    │   ├── hero-art.jpg    # Visual 3D utama hero section
+    │   ├── track-web.jpg   # Visual 3D track Web Modern
+    │   ├── track-ai.jpg    # Visual 3D track AI & Cloud
+    │   └── track-security.jpg # Visual 3D track Cyber Security
+    └── js/
+        └── main.js         # Dark mode switcher, GSAP ScrollTrigger, Motion cards, Lenis, filter & validasi
 ```
 
 ---
@@ -35,8 +34,8 @@ praktikum-pbw-m5/
 | :--- | :--- |
 | **5.1** Get Started & Containers | Bootstrap `5.3.8` via jsDelivr CDN (dengan atribut SRI `integrity` & `crossorigin`), `.container` |
 | **5.2** Grid Basic | Sistem grid 12-kolom Flexbox responsif (`.row`, `.col-lg-*`, `.row-cols-1 .row-cols-md-2 .row-cols-lg-3 .g-4`) |
-| **5.3** Typography, Colors, & Tables | `.display-4`, `.lead`, semantic colors, `.table-responsive > .table .table-striped .table-hover .table-bordered` + `.table-dark` |
-| **5.4** Images, Jumbotron/Hero, & Alerts | Hero section berbasis utility, visual SVG `.img-fluid`, dan `.alert-warning .alert-dismissible` |
+| **5.3** Typography, Colors, & Tables | `.display-3`, tipografi Orbitron/JetBrains Mono/Inter, palet Cyber-HUD via CSS tokens, `.table-responsive > .table .table-striped .table-hover .table-bordered` + `.table-dark` |
+| **5.4** Images, Jumbotron/Hero, & Alerts | Hero section berbasis utility, visual 3D `.img-fluid` (`assets/img/*.jpg`), dan `.alert .tf-alert-hud .alert-dismissible` |
 | **5.5** Buttons, Button Groups, Badges, & Progress | `.btn`, `.btn-outline-*`, `.btn-group` filter pembicara, `.badge`, dan `.progress` okupansi kursi |
 | **5.6** Spinners, Pagination, & List Groups | `.spinner-border` saat submit, `.pagination` jadwal Hari 1/Hari 2, dan `.list-group` benefit peserta |
 | **5.7** Cards, Dropdowns, Collapse, & Navbar | Sticky `.navbar` + `.dropdown`, `.card .h-100` pembicara, dan `.accordion` FAQ |
@@ -46,6 +45,8 @@ praktikum-pbw-m5/
 | **5.11** Checks, Radios, Range, & Input Groups | Radio kategori peserta, `.form-switch`, `.form-range` pengalaman + live badge, `.input-group.has-validation` (`@` & `+62`) |
 | **5.12** Floating Labels & Form Validation | `.form-floating`, `needs-validation` + JS `checkValidity()` → `.was-validated` + `.valid-feedback` / `.invalid-feedback` |
 
+> **Peningkatan Interaksi:** Menggunakan **GSAP + ScrollTrigger** untuk reveal judul per kata (`[data-split-words]`), **Motion** untuk animasi masuk dan hover card (`.tf-motion-card`), serta **Lenis** untuk smooth scrolling.
+
 ---
 
 ## Pemetaan Cakupan Modul 6 (Git & GitHub)
@@ -54,10 +55,10 @@ praktikum-pbw-m5/
 | :--- | :--- |
 | **6.1** Git Intro, Install, & Config | Konfigurasi `user.name`, `user.email`, dan `init.defaultBranch main` |
 | **6.2** Staging & Commit | Alur `git status`, `git add`, dan Conventional Commits (`chore:`, `feat:`, `fix:`, `docs:`) |
-| **6.3** Tagging, Stash, & History | Annotated release tag `v1.0.0` dan riwayat `git log --oneline --graph` |
-| **6.4** Branching & Merging | Feature branch workflow (`feat/layout-navigation`, `feat/event-showcase-schedule`, `feat/registration-form`, `fix/ui-polish`, `docs/readme`) |
+| **6.3** Tagging, Stash, & History | Annotated release tags (`v1.0.0` hingga `v2.0.0`) dan riwayat `git log --oneline --graph` |
+| **6.4** Branching & Merging | Feature/chore branch workflow (`feat/*`, `fix/*`, `docs/*`, `chore/*`) dengan merge ke `main` |
 | **6.5 & 6.6** GitHub Remote, Push, Pull, & Pages | Remote `origin` ke `Brain-Super-RY/praktikum-pbw-m5` + publikasi live di GitHub Pages |
-| **6.7** Pull Request (PR) | PR #1–#5 di-review dan di-merge ke `main` dengan penghapusan branch otomatis |
+| **6.7** Pull Request (PR) | Pull Request (#1–#10) di-review dan di-merge ke `main` dengan penghapusan branch otomatis |
 | **6.8 & 6.9** `.gitignore` & Advanced Git | `.gitignore` aktif; panduan latihan aman `stash`, `revert`, `reset`, `reflog`, dan merge conflict di bawah |
 
 ---
